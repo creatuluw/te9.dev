@@ -43,5 +43,5 @@ You can preview the production build with `npm run preview`.
 
 ---
 
-<!-- last-updated: 2026-12-15 -->
+<!-- last-updated: 2026-12-21 -->
 _Last updated weekly._
